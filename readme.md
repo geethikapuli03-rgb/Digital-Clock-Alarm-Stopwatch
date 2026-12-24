@@ -147,7 +147,6 @@ Functional verification and FPGA hardware implementation should be documented af
 
 ## Author
 
-**Puli Geethika**
 
 GitHub Username: geethikapuli03-rgb
 
